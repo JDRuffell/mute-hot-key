@@ -49,6 +49,46 @@ To ensure your mute utility is always active when you boot your PC, configure au
 > **Startup Delay Note:** 
 > Utilizing both startup methods simultaneously ensures reliable launching upon boot, though both instances will initialize concurrently. Expect a **1 to 2-minute initialization delay** immediately following desktop login before the `Pause` hotkey and OSD become fully responsive.
 
+## Configuring Automatic Startup with Administrator Privileges
+
+To ensure your mute utility runs automatically at startup with the elevated privileges required to hook global keys inside full-screen games, use Task Scheduler:
+
+   * Press Win + R, type taskschd.msc, and press Enter to open Task Scheduler.
+
+   * Click Create Task... in the right-hand action panel.
+
+   * General Tab:
+
+        Name your task (e.g., MicMuteUtility).
+
+        Select Run only when user is logged on (this ensures the tkinter OSD can render visually on your active desktop).
+
+        Check Run with highest privileges.
+
+        Set "Configure for:" to Windows 10 / 11.
+
+   * Triggers Tab:
+
+      *  Click New..., set "Begin the task" to At log on, and click OK.
+
+   * Actions Tab:
+
+       * Click New..., ensure Action is set to Start a program.
+
+      *  Program/script: <your path to .exe>
+
+      *  Start in (optional): <your path to the folder containing .exe>
+
+      *  Click OK.
+
+   * Conditions Tab:
+
+      *  Uncheck Start the task only if the computer is on AC power.
+
+   * Click OK to save the task (enter your Windows credentials if prompted).
+
+   > ** Startup Behavior Note:**
+   > Upon logging into Windows, the Task Scheduler triggers the primary elevated instance automatically. A secondary helper or bootloader process may initialize shortly after (~30 seconds) as dependencies resolve, after which the hotkey and OSD will be fully active and responsive across all applications and full-screen games.
 ---
 
 ## Troubleshooting & Git Cleanliness
