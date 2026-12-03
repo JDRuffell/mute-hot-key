@@ -1,4 +1,4 @@
-# Logitech G430 Mute Hotkey Utility & OSD
+# Hotkey Utility & OSD (Ai generated)
 
 A lightweight Python background utility that toggles your Logitech G430 microphone mute state and `0%` / `98%` volume level via the **`Pause`** key, accompanied by a modern, dark-themed on-screen display (OSD) notification.
 
