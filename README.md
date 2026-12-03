@@ -1,4 +1,4 @@
-# MicMute Hotkey Utility
+# MicMute Hotkey Utility (ai generated)
 
 A lightweight, background Windows utility written in Python that toggles your microphone's mute state and input volume (`0%` / `98%`) using the **`Pause`** key, displaying a sleek, data-driven On-Screen Display (OSD) overlay in the bottom-right corner of your primary monitor.
 
